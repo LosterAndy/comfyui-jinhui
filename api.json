@@ -1,0 +1,307 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "krea2_turbo_fp8_scaled.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+      "type": "krea2",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "qwen_image_vae.safetensors"
+    }
+  },
+  "20": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "lora_name": "Krea2_CleanLine_SoftModernAnime_Mugi.safetensors",
+      "strength_model": 0.46
+    }
+  },
+  "21": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "20",
+        0
+      ],
+      "lora_name": "Krea2_SoftCel_ThinImpasto_Mugi_v1.1.safetensors",
+      "strength_model": 0.45
+    }
+  },
+  "22": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "21",
+        0
+      ],
+      "lora_name": "Krea2_ruoganzhao_style.safetensors",
+      "strength_model": 0.55
+    }
+  },
+  "23": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "22",
+        0
+      ],
+      "lora_name": "Krea2Rella_c1-st8000.safetensors",
+      "strength_model": 0.42
+    }
+  },
+  "24": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "23",
+        0
+      ],
+      "lora_name": "krea2_fuzichoco.safetensors",
+      "strength_model": 0.36
+    }
+  },
+  "25": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "24",
+        0
+      ],
+      "lora_name": "light_c1-st7000.safetensors",
+      "strength_model": 0.48
+    }
+  },
+  "26": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "25",
+        0
+      ],
+      "lora_name": "Detailer_Beauty_Krea2.safetensors",
+      "strength_model": 0.4
+    }
+  },
+  "60": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "lora_name": "Krea2_CleanLine_SoftModernAnime_Mugi.safetensors",
+      "strength_model": 0.46
+    }
+  },
+  "61": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "60",
+        0
+      ],
+      "lora_name": "Krea2_SoftCel_ThinImpasto_Mugi_v1.1.safetensors",
+      "strength_model": 0.45
+    }
+  },
+  "62": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "61",
+        0
+      ],
+      "lora_name": "Krea2_ruoganzhao_style.safetensors",
+      "strength_model": 0.55
+    }
+  },
+  "63": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "62",
+        0
+      ],
+      "lora_name": "Krea2Rella_c1-st8000.safetensors",
+      "strength_model": 0.42
+    }
+  },
+  "64": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "63",
+        0
+      ],
+      "lora_name": "krea2_fuzichoco.safetensors",
+      "strength_model": 0.36
+    }
+  },
+  "65": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "64",
+        0
+      ],
+      "lora_name": "light_c1-st7000.safetensors",
+      "strength_model": 0.48
+    }
+  },
+  "66": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "65",
+        0
+      ],
+      "lora_name": "Detailer_Beauty_Krea2.safetensors",
+      "strength_model": 0.4
+    }
+  },
+  "67": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "66",
+        0
+      ],
+      "lora_name": "si_(wooupp)_000001000.safetensors",
+      "strength_model": 0.28
+    }
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "2",
+        0
+      ],
+      "text": "Exquisite high-craft Chinese-Japanese luxury anime game key visual illustration, refined thin-impasto and crisp fine-ink painting, three-quarter waist-up portrait of a graceful poetic young dragon-horned woman resembling Ling from Arknights centered slightly right and gazing calmly toward the viewer with an ethereal serene gentle smile. She has refined delicate pure-anime features, matte porcelain fair skin, luminous clear sky-cyan and ice-blue anime eyes framed by razor-fine dark upper lashes and tiny pinpoint catchlights, slender pointed ears with pale-jade and antique-gold tassel earrings, twin slender faceted translucent frost-white and pale-cyan eastern dragon horns with delicate gilded ornaments, and long flowing dry silky pale silver-blue hair fading softly into translucent celadon-cyan tips, separating cleanly into airy root-to-tip wispy individual strands across her forehead and shoulders. She wears a sumptuous cinnabar-crimson, moon-white, and obsidian-ink ceremonial Chinese silk brocade gown woven with delicate gold cloud-and-crane damask, an intricate antique-gold knotted collar clasp, sheer layered embroidered celadon-and-ivory silk sleeves, and intricately wrought antique-gold filigree wrist cuffs with beaded forearm chains and a tiny carved celadon-jade wine gourd charm dangling from her wrist bracelet. Her slender left hand firmly grips the carved obsidian-and-gold handle while her delicate right hand lightly steadies the scalloped gilded rim of a translucent cream-silk round fan painted with exquisite ink-wash branches and blooming crimson plum blossoms held gracefully in front of her chest; a real dark gnarled branch of blooming red plum blossoms enters cleanly from the left foreground. Directly behind her upper-left shoulder looms an extraordinarily detailed traditional white-furred Chinese Lion Dance head adorned with bold crimson, teal, black, and antique-gold concentric lacquer eyes, colorful silk pom-poms, antique brass bells, crimson silk tassels, and fluffy crisp ink-outlined pure-white fur tufts catching warm backlit edge light. Behind her stretches a rich matte deep cinnabar-crimson damask wall woven with imperial floral medallions and framed symmetrically by gilded carved wooden Chinese latticework borders, sliced cleanly by sharp diagonal dark window-lattice cast shadows. Clean architectural lighting: a crisp diagonal shaft of warm afternoon sunlight illuminates her lower cheek, chin, collarbone, gilded wrist cuffs, hands, translucent plum-blossom fan, and pure-white lion fur while casting a clean, sharply defined soft-edged cel-painterly shadow across her forehead and upper eyes, with tiny delicate drifting golden dust motes. Ultra-fine crisp dark-ink lineart, extreme drafting precision on dry individual pale-blue hair strands, lion fur, forearm jewelry, plum inkwork, and gilded filigree, restrained luminous matte luxury color harmony of cinnabar crimson, pale celadon blue, antique gold, ink black, and warm ivory, zero plastic gloss, zero wet hair sheen, zero muddy bloom haze, pure museum-grade commercial anime illustration. Continuous clean full-bleed illustration extending cleanly into all four empty corners."
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": [
+        "4",
+        0
+      ]
+    }
+  },
+  "6": {
+    "class_type": "EmptyLatentImage",
+    "inputs": {
+      "width": 2048,
+      "height": 1152,
+      "batch_size": 1
+    }
+  },
+  "7": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "26",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "6",
+        0
+      ],
+      "seed": 548291736,
+      "steps": 8,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "8": {
+    "class_type": "LatentUpscaleBy",
+    "inputs": {
+      "samples": [
+        "7",
+        0
+      ],
+      "upscale_method": "bislerp",
+      "scale_by": 1.25
+    }
+  },
+  "9": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "67",
+        0
+      ],
+      "positive": [
+        "4",
+        0
+      ],
+      "negative": [
+        "5",
+        0
+      ],
+      "latent_image": [
+        "8",
+        0
+      ],
+      "seed": 43,
+      "steps": 9,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 0.44
+    }
+  },
+  "10": {
+    "class_type": "VAEDecodeTiled",
+    "inputs": {
+      "samples": [
+        "9",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "tile_size": 512,
+      "overlap": 64,
+      "temporal_size": 64,
+      "temporal_overlap": 8
+    }
+  },
+  "11": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "10",
+        0
+      ],
+      "filename_prefix": "Jinhui"
+    }
+  }
+}
